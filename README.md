@@ -51,7 +51,7 @@ Playing with two windows on one computer means one microphone for both. Use the 
 
 Open `/ProxVoice/Demo/L_ProxVoiceDemo`. If you do not see it, turn on **Show Plugin Content** (and **Show Engine Content** when the plugin is installed into the engine) in the settings of the Content Browser.
 
-The map has a street with distance marks, a small room, a big hall, a tunnel and a radio bot.
+The map is a dark space outpost under a ringed planet: a street with distance marks, a small room, a big hall, a tunnel and a radio tower with a bot. Players and bots are crew members in protective suits. They walk, gesture while they talk and hold a handset on the radio.
 
 | Key | Action |
 |---|---|
@@ -165,7 +165,8 @@ For a "who is speaking" indicator use **Is Talking**, **Get Voice Level** or the
 
 ## Bots and echo mode for testing
 
-- Place a **Prox Voice Bot** in the level. It speaks with a generated sound that takes the same way as the voice of a player.
+- Place a **Prox Voice Bot** in the level. It speaks with a generated sound that takes the same way as the voice of a player. **Suit Color** changes its look, **Walk Radius** makes it walk.
+- The figure of the bot is the component **Prox Voice Crew**. You can add it to your own actors: it walks by itself, and **Set Talking** moves its hands and lights up the visor. It is a simple figure without a skeleton, meant for tests and prototypes.
 - **Set Input > Test Sound** on the component replaces the microphone with the same generated sound.
 - **Set Echo Mode** sends your own voice through the server and back, and you hear it from the place you choose. Useful for testing alone.
 - **Set Network Simulation** on the subsystem adds delay, jitter and packet loss to all voices you receive.
